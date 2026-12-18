@@ -1,7 +1,7 @@
 # D2I 2027 — Arianna's Thread
 
 Website of the 2027 Data-to-Information competitions (IEEE Information Theory
-Society, Student & Outreach Committee). One topic, three venues, one task each.
+Society, Student & Outreach Subcommittee). One topic, three venues, one task each.
 
 Published at <https://data-to-information.github.io/d2i2027/>
 (GitHub repo `data-to-information/d2i2027`, Pages from `main`, root folder).
